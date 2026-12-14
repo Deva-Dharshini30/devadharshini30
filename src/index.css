@@ -1,0 +1,122 @@
+:root {
+  /* Core Palette: Deep Navy Blue, Royal Purple, Soft Lavender, White, Light Grey */
+  --navy-950: #070d26;
+  --navy-900: #0b1437;
+  --navy-800: #111d4a;
+  --navy-700: #1b2c68;
+
+  --purple-700: #5b21b6;
+  --purple-600: #6d28d9;
+  --purple-500: #7c3aed;
+  --purple-400: #9f67ff;
+
+  --lavender-300: #c4b5fd;
+  --lavender-200: #ddd6fe;
+  --lavender-100: #ede9fe;
+  --lavender-50: #f5f3ff;
+
+  --white: #ffffff;
+  --grey-50: #f8fafc;
+  --grey-100: #f1f5f9;
+  --grey-200: #e2e8f0;
+  --grey-300: #cbd5e1;
+  --grey-500: #64748b;
+  --grey-700: #334155;
+  --grey-900: #0f172a;
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(135deg, #070d26 0%, #111d4a 45%, #3b1782 82%, #5b21b6 100%);
+  --gradient-purple: linear-gradient(135deg, #6d28d9 0%, #8b5cf6 100%);
+  --gradient-lavender: linear-gradient(180deg, #f5f3ff 0%, #ffffff 100%);
+  --gradient-card-border: linear-gradient(135deg, rgba(124, 58, 237, 0.35), rgba(196, 181, 253, 0.25));
+
+  /* Shadows & Glows */
+  --shadow-sm: 0 4px 14px rgba(11, 20, 55, 0.06);
+  --shadow-md: 0 12px 30px rgba(11, 20, 55, 0.09);
+  --shadow-lg: 0 22px 48px rgba(11, 20, 55, 0.14);
+  --glow-purple: 0 0 28px rgba(124, 58, 237, 0.38);
+  --glow-purple-soft: 0 10px 26px rgba(109, 40, 217, 0.22);
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout & Radii */
+  --container-max: 1180px;
+  --nav-height: 76px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--nav-height);
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--grey-900);
+  background-color: var(--white);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--purple-400);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
